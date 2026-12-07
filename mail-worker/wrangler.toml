@@ -11,9 +11,9 @@ enabled = true
 #database_name = ""		# D1 database name
 #database_id = ""		# D1 database id
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "a44d06363d904d32b2a4b9fe5c96d8c8"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
